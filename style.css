@@ -13,12 +13,18 @@ body {
   font-size: 1rem;
   line-height: 1.6;
   word-spacing: 2px;
-  background-color: rgb(243, 178, 104);
+  background-color: rgb(235, 167, 90);
   font-family: Arial, Helvetica, sans-serif;
 }
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 70px;
+}
+header {
+  background: linear-gradient(rgb(235, 167, 90), rgb(235, 167, 90));
+  position: sticky;
+  border-radius: 20px;
+  top: 0;
 }
 .nav-container {
   display: flex;
